@@ -176,6 +176,9 @@ plugin is installed, and on its own admin page. It does nothing else on the fron
 
 == Changelog ==
 
+= 1.0.4 =
+* Tweak: the plugin's author link now points to https://www.studio1119.ai.
+
 = 1.0.3 =
 * Add: REST endpoints for blog posts, so CataSEO can draft, assess and publish WordPress posts for your store. This release is required for any of the blog features.
 * Fix: the "View documentation" link opened a page that no longer exists.
@@ -185,6 +188,9 @@ plugin is installed, and on its own admin page. It does nothing else on the fron
 * Docs: the listing now documents exactly what data is sent to the CataSEO service, and links the terms of service and privacy policy.
 
 == Upgrade Notice ==
+
+= 1.0.4 =
+Updates the author link. No functional changes.
 
 = 1.0.3 =
 Adds blog post support, fixes a broken help link, and stops the plugin contacting CataSEO before you have connected your store. Required for the blog features; recommended for everyone.

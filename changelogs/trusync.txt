@@ -1,5 +1,9 @@
 *** TruSync Changelog ***
 
+2026-12-09 - version 0.1.1
+* Fix - "View documentation" link opened a page that no longer exists
+* Tweak - Author link now points to https://www.studio1119.ai
+
 2026-04-13 - version 0.1.0
 * New - Initial release
 * Added - Automatic order and inventory synchronization with QuickBooks Online

@@ -66,10 +66,14 @@ The plugin removes its own options, the WooCommerce webhooks it registered, and 
 
 == Changelog ==
 
-= {{APP_VERSION}} =
+= 0.1.1 =
+* Fix: the "View documentation" link opened a page that no longer exists.
+* Tweak: the plugin's author link now points to https://www.studio1119.ai.
+
+= 0.1.0 =
 * Initial release.
 
 == Upgrade Notice ==
 
-= {{APP_VERSION}} =
-Initial release.
+= 0.1.1 =
+Fixes the documentation link.
