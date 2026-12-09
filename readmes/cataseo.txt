@@ -18,7 +18,7 @@ product descriptions and SEO meta for your catalog.
 The plugin adds a CataSEO item to your WooCommerce menu showing connection status and
 which SEO plugin it has detected. From there, a button opens the CataSEO dashboard in a
 new tab. Optimization, billing and account management all happen there, at
-https://app.cataseo.ai — the plugin's job is to connect the two and to write approved
+[app.cataseo.ai](https://app.cataseo.ai) — the plugin's job is to connect the two and to write approved
 content back into your store.
 
 Yoast, Rank Math and AIOSEO give you the fields. They don't write what goes in them, and
@@ -91,7 +91,7 @@ This plugin is an interface to CataSEO, a paid cloud service operated by Studio 
 It does not work without an account, and all content generation happens on CataSEO's
 servers — no AI model runs inside WordPress.
 
-Once you connect your store, the following is sent to https://app.cataseo.ai:
+Once you connect your store, the following is sent to [app.cataseo.ai](https://app.cataseo.ai):
 
 * Product data: names, descriptions, categories, brands, image URLs, and the SEO meta
   fields listed above.
@@ -107,8 +107,10 @@ is sent before you connect the store, and disconnecting stops it.
 During setup you are subscribed to a monthly SEO report, emailed to you. You can
 unsubscribe from the Analytics screen at any time.
 
-Terms of service: https://www.cataseo.ai/terms-of-service
-Privacy policy: https://www.cataseo.ai/privacy-policy
+* Website: [www.cataseo.ai](https://www.cataseo.ai)
+* Support: [CataSEO help centre](https://www.cataseo.ai/help)
+* Terms of service: [www.cataseo.ai/terms-of-service](https://www.cataseo.ai/terms-of-service)
+* Privacy policy: [www.cataseo.ai/privacy-policy](https://www.cataseo.ai/privacy-policy)
 
 == Installation ==
 
@@ -145,7 +147,8 @@ Nothing reaches a product until you approve it.
 = Do I need an account, and is it free? =
 
 You need a CataSEO account, which you create when you connect the store. The plugin is
-free. CataSEO is a paid service with a free allowance; plans are on cataseo.ai.
+free. CataSEO is a paid service with a free allowance; plans are on
+[cataseo.ai](https://www.cataseo.ai).
 
 = What is sent to CataSEO's servers? =
 
