@@ -59,7 +59,7 @@
       "root_element_id": "trusync-root",
       "option_prefix": "trusync",
       "meta_prefix": "_trusync",
-      "docs_url": "https://www.trusync.ai/woocommerce-docs",
+      "docs_url": "https://www.trusync.ai/woocommerce-quickbooks-sync",
       "description": "Automatic order and inventory synchronization with QuickBooks Online.",
       "connect_heading": "Connect your store",
       "connect_description": "Connect your store to TruSync to start syncing orders and inventory with QuickBooks Online.",
