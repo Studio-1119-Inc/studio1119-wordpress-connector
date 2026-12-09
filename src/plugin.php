@@ -5,7 +5,7 @@
  * Description: {{APP_DESCRIPTION}}
  * Version:     {{APP_VERSION}}
  * Author:      Studio 1119, Inc.
- * Author URI:  https://studio1119.com
+ * Author URI:  https://www.studio1119.ai
  * License:     GPLv2 or later
  * License URI: https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
  * Text Domain: {{APP_TEXT_DOMAIN}}

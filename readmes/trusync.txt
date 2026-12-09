@@ -2,7 +2,7 @@
 Contributors: developstudio1119
 Tags: woocommerce, quickbooks, accounting, inventory, sync
 Requires at least: 6.4
-Tested up to: 7.0
+Tested up to: 7.1
 Requires PHP: 7.4
 Stable tag: {{APP_VERSION}}
 License: GPLv2 or later
@@ -26,7 +26,11 @@ Once you connect your store, {{APP_MENU_TITLE}} keeps WooCommerce and QuickBooks
 
 {{APP_PLUGIN_NAME}} is the WooCommerce connector for the {{APP_MENU_TITLE}} service, and a {{APP_MENU_TITLE}} account is required. All order processing, QuickBooks Online communication, billing, and account management happen on the {{APP_MENU_TITLE}} service. The plugin securely links your store to that service over the WooCommerce REST API and provides single sign-on to the {{APP_MENU_TITLE}} dashboard. No accounting data is stored in WordPress.
 
-* Service: {{APP_WIDGET_URL}}
+* Service: [{{APP_WIDGET_URL}}]({{APP_WIDGET_URL}})
+* Website: [www.trusync.ai](https://www.trusync.ai)
+* Support: [TruSync help centre](https://www.trusync.ai/help/index)
+* Terms of service: [www.trusync.ai/terms-of-service](https://www.trusync.ai/terms-of-service)
+* Privacy policy: [www.trusync.ai/privacy-policy](https://www.trusync.ai/privacy-policy)
 
 == Installation ==
 
@@ -52,6 +56,13 @@ Order and inventory processing happens on the {{APP_MENU_TITLE}} service. The pl
 = What happens when I uninstall the plugin? =
 
 The plugin removes its own options, the WooCommerce webhooks it registered, and the WooCommerce API keys created during connection. Your WooCommerce orders and products are never modified or deleted.
+
+== Screenshots ==
+
+1. Keep your online store inventory and your QuickBooks Online books in sync automatically.
+2. Every order flows from your online store through TruSync into QuickBooks Online, updating sales and stock.
+3. The TruSync dashboard shows your QuickBooks connection, live sync statistics, and recent order activity.
+4. Connect your QuickBooks Online account in a few guided steps to start syncing.
 
 == Changelog ==
 
